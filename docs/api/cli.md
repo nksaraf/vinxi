@@ -14,6 +14,12 @@ By default, the dev server starts on port 3000. You can change this using the `-
 vinxi dev --port 3001
 ```
 
+Use `--open` to open the app in your default browser when the dev server starts.
+
+```bash
+vinxi dev --port 3001 --open
+```
+
 ## `vinxi build`
 
 Builds your app for production. By default, it looks for a `app.config.js` file in the current directory for your app description. You can also pass a path to a different app config file using the `--config` option.

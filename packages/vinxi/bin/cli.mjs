@@ -52,6 +52,10 @@ const command = defineCommand({
 					type: "number",
 					description: "Port to listen on (default: 3000)",
 				},
+				open: {
+					type: "boolean",
+					description: "Open the app in the browser on startup (default: false)",
+				},
 				host: {
 					type: "boolean",
 					description: "Expose to host (default: false)",
@@ -197,6 +201,9 @@ const command = defineCommand({
 					preset: preset,
 				});
 				listener = await devServer.listen();
+				if (args.open) {
+					await listener.open();
+				}
 			},
 		},
 		build: {
